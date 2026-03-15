@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+</head>
+<body>
+
+  <main class="weather__app">
+    <header class="search">
+      <form class="search__form">
+        <input type="text" placeholder="Search city" class="search__input">
+        <button class="search__button">
+          <span class="material-symbols-outlined">search</span>
+        </button>
+      </form>
+    </header>
+
+    <section class="section__weather hidden">
+      <div class="details">
+        <div class="city">
+          <span class="material-symbols-outlined">location_on</span>
+          <h2 class="city__name">Kiev</h2>
+        </div>
+        <h4 class="date">Thu, 12 Mar</h4>
+      </div>
+
+      <div class="weather__summary">
+        <img src="icons/Dreary.svg" alt="dreary" class="summary__img">
+        <div class="summaru__info">
+          <h1 class="temp">14 °C</h1>
+          <h3 class="description">Dreary</h3>
+          <h5 class="precipitation">Precipitation: 10%</h5>
+        </div>
+      </div>
+
+      <div class="additional__info">
+        <div class="info__item">
+          <span class="material-symbols-outlined">water_drops</span>
+          <div>
+            <h3 class="humiditi__title">Humidity</h3>
+            <h4 class="humiditi__text">62%</h4>
+          </div>
+        </div>
+
+        <div class="info__item">
+          <span class="material-symbols-outlined">air</span>
+          <div>
+            <h3 class="wind__title">Wind speed</h3>
+            <h3 class="wind__title-pc">Wind</h3>
+            <h4 class="wind__text">1.6 M/s</h4>
+          </div>
+        </div>
+
+        <div class="info__item precipitation">
+          <span class="material-symbols-outlined">umbrella</span>
+          <div>
+            <h3 class="precipitation__title">Precipitation</h3>
+            <h4 class="precipitation__text">10%</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="weekly__forecast">
+        <div class="forecast__card">
+          <h5 class="card__date">07 Mar</h5>
+          <img src="icons/T-storms.svg" alt="forecast" class="card__img">
+          <h5 class="card__temp">12 °C</h5>
+        </div>
+        <div class="forecast__card">
+          <h5 class="card__date">08 Mar</h5>
+          <img src="icons/T-storms.svg" alt="forecast" class="card__img">
+          <h5 class="card__temp">14 °C</h5>
+        </div>
+        <div class="forecast__card">
+          <h5 class="card__date">09 Mar</h5>
+          <img src="icons/T-storms.svg" alt="forecast" class="card__img">
+          <h5 class="card__temp">15 °C</h5>
+        </div>
+        <div class="forecast__card">
+          <h5 class="card__date">10 Mar</h5>
+          <img src="icons/T-storms.svg" alt="forecast" class="card__img">
+          <h5 class="card__temp">16 °C</h5>
+        </div>
+        <div class="forecast__card">
+          <h5 class="card__date">11 Mar</h5>
+          <img src="icons/T-storms.svg" alt="forecast" class="card__img">
+          <h5 class="card__temp">14 °C</h5>
+        </div>
+      </div>
+    </section>
+
+    <section class="section__empty">
+      <img src="images/empty.png" alt="img" class="empty__img">
+      <h1 class="empty__title">Search city</h1>
+      <h4 class="empty__text">Enter a city name to get the latest weather updates.</h4>
+    </section>
+    <section class="section__not-found hidden">
+      <img src="images/error-404.png" alt="" class="not-found__img">
+      <h1 class="not-found__title">Not found</h1>
+    </section>
+  </main>
+
+  <script src="./scripts/main.js"></script>
+</body>
+</html>
